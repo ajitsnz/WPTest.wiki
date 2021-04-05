@@ -7,7 +7,7 @@ Prerequisite - .netcore
 * dotnet restore 
 * dotnet build
 * dotnet test (Will execute tests)
-* Restult will be visible in command line 
+* Restult will be displayed in command line 
 * eg : Failed!  - Failed:     3, Passed:     5, Skipped:     0, Total:     8, Duration: 14 s - WPTest.dll (netcoreapp3.1) 
 
 **2) Executing from Visual studio (2019)**
